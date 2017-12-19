@@ -30,7 +30,8 @@
 * [django-rq](https://github.com/ui/django-rq): Redis 기반 Queue, 다른 라이브러리와 달리 설정이 매우 간편
 ## Setting
 * [django-configurations](https://github.com/jazzband/django-configurations): class 기반 환경 설정, 다중 상속을 통해 환경 구성 가능
-* [django-constance](https://github.com/jazzband/django-constance): DB 기반 서비스 환경 설정, 예) 가격, 아이템 등
+* [django-constance](https://github.com/jazzband/django-constance): DB 기반 서비스 환경 설정(Static)
+* [django-dynamic-preferences](https://github.com/EliotBerriot/django-dynamic-preferences): DB 기반 서비스 환경 설정(Dynamic)
 ## Testing
 * [factory_boy](https://github.com/FactoryBoy/factory_boy/): Model fixture
 * [model-mommy](https://github.com/vandersonmota/model_mommy/): Auto Model fixture

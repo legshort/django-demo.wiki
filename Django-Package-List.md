@@ -5,6 +5,7 @@
         * Admin에서만 사용시 Form 만들 필요 없음, DAL은 Form 생성 필수
 * [django-adminactions](https://github.com/saxix/django-adminactions/): 다양한 Admin 추가 action, 예) Excel Export
 * [django-admin-view-permission](https://github.com/ctxis/django-admin-view-permission): view 권한 추가
+* [django-admin-easy](https://github.com/ebertti/django-admin-easy): Admin Util
 ## Audit
 * [django-simple-history](https://github.com/treyhunner/django-simple-history): model 변경 히스토리
 * [django-field-history](https://github.com/grantmcconnaughey/django-field-history): field 변경 히스토리

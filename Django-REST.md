@@ -27,6 +27,7 @@
     * TimeStampedModel: created, modified 필드 지원
     * Choices
 * [django-safedelete](https://github.com/makinacorpus/django-safedelete)
+    * on_delete=PROTECT
 ## Queue
 * [django-rq](https://github.com/ui/django-rq): Redis 기반 Queue, 다른 라이브러리와 달리 설정이 매우 간편
 ## Setting

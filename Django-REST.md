@@ -51,7 +51,7 @@
 * patch: http://www.alexandrejoseph.com/blog/2015-08-21-python-mock-example.html
 * patch: http://fgimian.github.io/blog/2014/04/10/using-the-python-mock-library-to-fake-regular-functions-during-tests/
 * mock.side_effect: https://www.programcreek.com/python/example/15532/mock.side_effect
-## Site
-* Source Desc: http://www.cdrf.co/
 * TDD + django + pycharm: https://anvileight.com/blog/2016/03/22/test-driven-development-with-python-using-pycharm/
 * BDD + django + pycharm: https://anvileight.com/blog/2016/04/12/behavior-driven-development-pycharm-python-django/
+## Site
+* Source Desc: http://www.cdrf.co/

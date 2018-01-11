@@ -53,3 +53,5 @@
 * mock.side_effect: https://www.programcreek.com/python/example/15532/mock.side_effect
 ## Site
 * Source Desc: http://www.cdrf.co/
+* TDD + django + pycharm: https://anvileight.com/blog/2016/03/22/test-driven-development-with-python-using-pycharm/
+* BDD + django + pycharm: https://anvileight.com/blog/2016/04/12/behavior-driven-development-pycharm-python-django/

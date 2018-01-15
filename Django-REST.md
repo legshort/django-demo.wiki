@@ -3,6 +3,7 @@
     * django-autocomplete-light(이하 DAL)에 비해 인기도는 낮지만 장점 존재
         * 필수로 추가하는 URL에 기본 staff 권한 부여, DAL은 기본 보안 없음
         * Admin에서만 사용시 Form 만들 필요 없음, DAL은 Form 생성 필수
+    * [ModelAdmin.raw_id_fields](https://docs.djangoproject.com/en/2.0/ref/contrib/admin/#django.contrib.admin.ModelAdmin.raw_id_fields)로 대체 가능
 * [django-adminactions](https://github.com/saxix/django-adminactions/): 다양한 Admin 추가 action, 예) Excel Export
 * [django-admin-view-permission](https://github.com/ctxis/django-admin-view-permission): view 권한 추가
 * [django-admin-easy](https://github.com/ebertti/django-admin-easy): Admin Util

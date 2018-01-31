@@ -58,3 +58,5 @@
 * Django Log: https://medium.com/@lincolnloop/django-logging-the-right-way-343e03fc7c5a
 ## Site
 * Source Desc: http://www.cdrf.co/
+## Video
+* 비트패킹 파이썬 개발 후기: https://www.pycon.kr/2016apac/program/10

@@ -56,6 +56,7 @@
 * TDD + django + pycharm: https://anvileight.com/blog/2016/03/22/test-driven-development-with-python-using-pycharm/
 * BDD + django + pycharm: https://anvileight.com/blog/2016/04/12/behavior-driven-development-pycharm-python-django/
 * Django Log: https://medium.com/@lincolnloop/django-logging-the-right-way-343e03fc7c5a
+* DRF + React: https://www.valentinog.com/blog/tutorial-api-django-rest-react/
 ## Site
 * Source Desc: http://www.cdrf.co/
 ## Talk

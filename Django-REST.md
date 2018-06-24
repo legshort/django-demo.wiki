@@ -39,6 +39,8 @@
 * [factory_boy](https://github.com/FactoryBoy/factory_boy/): Model fixture
 * [model-mommy](https://github.com/vandersonmota/model_mommy/): Auto Model fixture
 * [django-test-without-migrations](https://github.com/henriquebastos/django-test-without-migrations)
+* [locust](https://locust.io/): load test
+* [ngrok](https://ngrok.com/): 외부에서 로컬 서버 접속
 ## Translation
 * [django-rosetta](https://github.com/mbi/django-rosetta/): Admin에서 PO 파일 관리, mo 파일 자동 갱신
 ## More
